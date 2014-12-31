@@ -4,28 +4,20 @@ The Wiki bots project is a project designed to recreate all of the bot accounts 
 
 Here we will list the current state of each bot. This may or may not be up to date.
 
+#GenericBot Task List
+Redo page get to use Wiki API. Useful links include:
+[XML Tutorial](http://www.w3schools.com/xml/default.asp)
+[Wiki API](http://wiki.scratch.mit.edu/w/api.php)
+[Wiki API Manual](https://www.mediawiki.org/wiki/API:Main_page)
+Add an XML parser.
+
 #Wiki Monitor
 This bot is run by jvvg. Its' home page can be viewed [here](http://wiki.scratch.mit.edu/wiki/User:WikiMonitor).
-
-##Supports
-*Page Access
-##Lacks
-*All Wiki Monitor Tasks
 
 #Vox Bot
 This bot is run by KrIsMa. Its' home page  can be viewed [here](http://wiki.scratch.mit.edu/wiki/User:VoxBot).
 
-##Supports
-*Page Access
-##Lacks
-*All Vox Bot Tasks
-
 #ThisIsAnAccount
 This bot is run by Krett12. Its' home page  can be viewed [here](http://wiki.scratch.mit.edu/wiki/User:WikiMonitor).
-
-##Supports
-*Page Access
-##Lacks
-*All ThisIsAnAccount Tasks
 
 View http://wiki.scratch.mit.edu/wiki/Scratch_Wiki:Bots/Areas for a general list of bot tasks.
