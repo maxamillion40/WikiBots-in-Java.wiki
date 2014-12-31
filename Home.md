@@ -5,7 +5,7 @@ The Wiki bots project is a project designed to recreate all of the bot accounts 
 Here we will list the current state of each bot. This may or may not be up to date.
 
 #Wiki Monitor
-This bot is run by jvvg. Its' home page is: http://wiki.scratch.mit.edu/wiki/User:WikiMonitor
+This bot is run by jvvg. Its' home page can be viewed [here](http://wiki.scratch.mit.edu/wiki/User:WikiMonitor).
 
 ##Supports
 *Page Access
@@ -13,7 +13,7 @@ This bot is run by jvvg. Its' home page is: http://wiki.scratch.mit.edu/wiki/Use
 *All Wiki Monitor Tasks
 
 #Vox Bot
-This bot is run by KrIsMa. Its' home page is: http://wiki.scratch.mit.edu/wiki/User:VoxBot
+This bot is run by KrIsMa. Its' home page  can be viewed [here](http://wiki.scratch.mit.edu/wiki/User:VoxBot).
 
 ##Supports
 *Page Access
@@ -21,7 +21,7 @@ This bot is run by KrIsMa. Its' home page is: http://wiki.scratch.mit.edu/wiki/U
 *All Vox Bot Tasks
 
 #ThisIsAnAccount
-This bot is run by Krett12. Its' home page is: http://wiki.scratch.mit.edu/wiki/User:WikiMonitor
+This bot is run by Krett12. Its' home page  can be viewed [here](http://wiki.scratch.mit.edu/wiki/User:WikiMonitor).
 
 ##Supports
 *Page Access
