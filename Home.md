@@ -1,5 +1,7 @@
 Welcome to the WikiBots-in-Java wiki!
 
+The Wiki bots project is a project designed to recreate all of the bot accounts on the [Scratch Wiki](http://wiki.scratch.mit.edu/wiki/Scratch_Wiki_Home). It was started by Scratcher maxcreate and has expanded to include Scratcher ErnieParke.
+
 Here we will list the current state of each bot. This may or may not be up to date.
 
 #Wiki Monitor
