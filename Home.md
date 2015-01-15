@@ -5,11 +5,8 @@ The Wiki bots project is a project designed to recreate all of the bot accounts 
 Here we will list the current state of each bot. This may or may not be up to date.
 
 #GenericBot Task List
-Redo page get to use Wiki API. Useful links include:<br />
-[XML Tutorial](http://www.w3schools.com/xml/default.asp)<br />
-[Wiki API](http://wiki.scratch.mit.edu/w/api.php)<br />
-[Wiki API Manual](https://www.mediawiki.org/wiki/API:Main_page)<br />
-Add an XML parser.
+Add in image and category parsing.
+Add support for accessing & storing revisions/pertinent revision data.
 
 #Wiki Monitor
 This bot is run by jvvg. Its' home page can be viewed [here](http://wiki.scratch.mit.edu/wiki/User:WikiMonitor).
