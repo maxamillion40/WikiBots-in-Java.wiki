@@ -4,7 +4,7 @@ The Wiki bots project is a project designed to recreate all of the bot accounts 
 
 Here we will list the current state of each bot. This may or may not be up to date.
 
-#GenericBot Task List
+#GenericBot Todo List
 Add support for accessing & storing revisions/pertinent revision data.
 
 #Wiki Monitor
