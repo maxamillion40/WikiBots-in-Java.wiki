@@ -18,6 +18,11 @@ This bot is run by Krett12. Its' home page  can be viewed [here](http://wiki.scr
 
 View http://wiki.scratch.mit.edu/wiki/Scratch_Wiki:Bots/Areas for a general list of bot tasks.
 
+Link Code dump:
+Get the past 12 revisions to a page:
+http://wiki.scratch.mit.edu/w/api.php?format=xml&action=query&prop=revisions&titles=Show_(block)&rvprop=user|comment|timestamp&rvstartid=1000000000&rvendid=1&rvlimit=12
+How to get past 12 revisions with edits included?
+
 PHP Code dump:
 $revinfo_xml = new SimpleXMLElement(curl_get('http://wiki.scratch.mit.edu/w/api.php?format=xml&action=query&prop=revisions&titles=' . rawurlencode($page_info[$pageid]) . '&rvprop=user|comment|timestamp&rvstartid=' . $idtorestore . '&rvendid=' . $idtorestore));
   $comment = (string)$revinfo_xml->query->pages->page->revisions->rev->attributes()->comment;
