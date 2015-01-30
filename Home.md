@@ -5,7 +5,7 @@ The Wiki bots project is a project designed to recreate all of the bot accounts 
 Here we will list the current state of each bot. This may or may not be up to date.
 
 #GenericBot Todo List
-Add support for accessing & storing revisions/pertinent revision data.
+Add support for accessing recent changes and pages that link to a certain place.
 
 #Wiki Monitor
 This bot is run by jvvg. Its' home page can be viewed [here](http://wiki.scratch.mit.edu/wiki/User:WikiMonitor).
@@ -17,9 +17,3 @@ This bot is run by KrIsMa. Its' home page  can be viewed [here](http://wiki.scra
 This bot is run by Krett12. Its' home page  can be viewed [here](http://wiki.scratch.mit.edu/wiki/User:WikiMonitor).
 
 View http://wiki.scratch.mit.edu/wiki/Scratch_Wiki:Bots/Areas for a general list of bot tasks.
-
-Link Code dump:
-Get the past 12 revisions to a page:
-http://wiki.scratch.mit.edu/w/api.php?format=xml&action=query&prop=revisions&titles=Show_(block)&rvprop=user|comment|timestamp&rvstartid=1000000000&rvendid=1&rvlimit=12
-
-http://wiki.scratch.mit.edu/w/api.php?format=xml&action=query&prop=revisions&titles=Show_(block)&rvprop=user|comment|timestamp|content&rvstartid=1000000000&rvendid=1&rvlimit=12
